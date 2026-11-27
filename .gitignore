@@ -1,0 +1,27 @@
+# Python / Jupyter
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Áudios, checkpoints e pesos de modelos locais
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.onnx
+models/
+checkpoints/
+datasets/
+
+# Sistema / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
