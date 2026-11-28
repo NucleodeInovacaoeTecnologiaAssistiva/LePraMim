@@ -1,11 +1,11 @@
-# Leitura com a Própria Voz (Projeto 2 — Nome em definição)
+# LePraMim (Projeto 2 — Nome em definição)
 
 [![Status](https://img.shields.io/badge/Status-Pesquisa_Inicial-yellow.svg)](#pesquisa-inicial)
 [![GTA](https://img.shields.io/badge/Org-Grupo_de_Tecnologias_Assistivas-blue.svg)](https://github.com/grupo-de-tecnologias-assistivas)
 
 > Aplicativo assistivo voltado para pessoas com deficiência visual lerem textos com a **própria voz**, a partir de um modelo treinado ou adaptado com essa voz.
 
-*(O nome definitivo deste projeto será escolhido em enquete pelo grupo.)*
+
 
 ---
 
